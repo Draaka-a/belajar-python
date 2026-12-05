@@ -89,10 +89,90 @@ Eitssss...
 String disini bukan jaring yaaa...
 Di python string adalah tipe data untuk bilang bahwa itu tulisan.
 Itulah makanya ada meme '1' == 1 hasilnya false.
-Karena yang dibandingkan adalah 1 yang bertipe data string, dengan 1 yang bertipe data integer 
+Karena yang dibandingkan adalah 1 yang bertipe data string, dengan 1 yang bertipe data integer
 '''
 
 nama = 'Dika'
 print("nama = 'Dika' tipe datanya adalah:")
 print(type(nama))
+space()
+
+'Bukan hanya itu, ada beberapa cara membuat/memanggil string'
+
+"""
+Membuat string multi-line
+String multi-line bisa dibuat dengan 3 single quote ('''...''')
+"""
+
+'''
+Atau bisa juga menggunakan 3 double quote ("""...""")
+Penggunaannya tergantung text yang akan kalian tulis
+'''
+
+salam = '''Haloowww...
+Nama saya Dika.
+Saya jurusan perhotelan yang tertarik pada AI/ML'''
+print(salam)
+space()
+
+'''
+Nah ternyata string itu adalah urutan karakter.
+Jadi karakternya bisa diakses menggunakan indexing
+Ingat yaa, index dimulai dari 0 
+'''
+
+print("nama = 'Dika' index [2] nya adalah ")
+print(nama[2])
+space()
+
+'''
+Tetapi, string tidak bisa diubah dengan indexing atau imumtable 
+'''
+
+# nama[4] = 'J'
+# print(nama)
+#
+# '''
+# Traceback (most recent call last):
+#   File "/home/dikamahendra/projects/belajar-python/2nd-modul.py", line 132, in <module>
+#     nama[4] = 'J'
+#     ~~~~^^^
+# TypeError: 'str' object does not support item assignment
+#
+# '''
+
+'''
+String juga bisa diakses menggunakan slicing
+'''
+
+print(nama[2:4])
+space()
+
+'''
+Dan masih banyak lagi string yang ada...
+Bisa kalian lihat di https://docs.python.org/3/library/string.html
+'''
+
+batas('Collection Data Type')
+batas('List')
+space()
+
+'''
+Collection Data Type adalah tipe data yang memiliki lebih dari satu tipe data Primitif
+Cara mendeklarasikan list sangat mudah, tinggal buat "variable = []"
+List juga sama menggunakan indexing dari 0. Rumus slicing:
+variable[mulai:akhir:langkah]
+'''
+
+car_list = ['Corvette', 'Lamborghini', 'BMW', 'Porsche', 'Mercedes-Benz']
+print(car_list)
+
+'Cara Indexing'
+print('index [2] pada "car_list" adalah:')
+print(car_list[2])
+space()
+
+'Cara Slicing'
+print('urutan dari index 0 sampai akhir dengan 2 langkah adalah:')
+print(car_list[0:5:2])
 space()
