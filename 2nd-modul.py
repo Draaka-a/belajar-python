@@ -158,7 +158,7 @@ batas('List')
 space()
 
 '''
-Collection Data Type adalah tipe data yang memiliki lebih dari satu tipe data Primitif
+Collection Data Type adalah tipe data yang dapat memiliki lebih dari satu data
 Cara mendeklarasikan list sangat mudah, tinggal buat "variable = []"
 List juga sama menggunakan indexing dari 0. Rumus slicing:
 variable[mulai:akhir:langkah]
@@ -175,4 +175,37 @@ space()
 'Cara Slicing'
 print('urutan dari index 0 sampai akhir dengan 2 langkah adalah:')
 print(car_list[0:5:2])
+space()
+
+batas('Tuple')
+space()
+
+'''
+Tuple secara singkat adalah list yang immutable
+Umumnya tuple digunakan untuk sekali deklarasi dan dapat di eksekusi lebih cepat
+Cara mendeklarasikan tuple sangat mudah yaitu dengan "()"
+'''
+
+my_data = ('Dika', 16, 'Sasbama', 'Indonesia', True)
+print(my_data)
+print(f'tipe data dari variable "my_data" adalah \n{type(my_data)}')
+space()
+
+'''
+Tuple juga memiliki cara indexing dan splicing yang sama.
+Yang tidak sama adalah Tuple immutable
+'''
+
+print(my_data[3])
+print(my_data[0:5:3])
+'''
+my_data[0] = 35
+
+Output:
+    Traceback (most recent call last):
+  File "/home/dikamahendra/projects/belajar-python/2nd-modul.py", line 201, in <module>
+    my_data[0] = 35
+    ~~~~~~~^^^
+TypeError: 'tuple' object does not support item assignment
+'''
 space()
