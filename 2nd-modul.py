@@ -209,3 +209,107 @@ Output:
 TypeError: 'tuple' object does not support item assignment
 '''
 space()
+
+batas('Set')
+space()
+
+'''
+Set adalah tipe data yang tidak memiliki urutan.
+Ada beberapa kemiripan Set dengan Tuple:
+    1. Set dan Tuple sama sama tidak bisa diubah (ini aja sih sebenrnya)
+Seperti yang sudah disebutkan tadi, tipe data Set tidak memiliki urutan,
+jadi kita tidak bisa melakukan indexing pada Set 
+Cara membuat set adalah dengan menggunakan "{}"
+
+Set biasa digunakan jika kalian ingin menghilangkan data duplikasi dengan cepat
+Sebaliknya, jika memerlukan data yang berurutan, Set wajib dihindari karena bersifat tidak berurutan
+'''
+
+xset = {1, 2, 3, 6, 4, 5}
+print(xset)
+print(type(xset))
+space()
+
+'''
+xset[0] = 7
+
+Output:
+TypeError: 'set' object does not support item assignment
+'''
+
+'''
+print(xset[3])
+
+Output:
+TypeError: 'set' object is not subscriptable
+'''
+
+'''
+Dalam modul ini, ada 2 method yang ditunjukkan dalam Set
+    1. .union (Gabungan 2 data dan menghilangkan data duplikat)
+    2. .intersection (irisan)
+'''
+
+yset = {1, 2, 3, 4, 5, 67}
+zset = {67, 8, 9, 10}
+
+union_hasil = yset.union(zset)
+print(union_hasil)
+space()
+
+intsct_hasil = yset.intersection(zset)
+print(intsct_hasil)
+space()
+
+batas('Dictionary')
+space()
+
+'''
+Kamus??
+Hahaha, Dictionary... Itu adalah salah satu tipe data di Python
+Dan secara perilaku, emang mirip kamus...
+karena di python Dictionary itu adalah kumpulan key-value yang tidak berurutan (inget seperti tipe data apa?)
+Kalo dikamus isinya
+    Konnichiwa : Halo, Selamat Siang
+Dictionary di python juga sama:
+'''
+
+'''my_data = ('Dika', 16, 'Sasbama', 'Indonesia', True)'''
+xdict = {
+        'Nama' : nama,
+        'Umur' : 16,
+        'Country' : my_data[3]
+        }
+
+print(xdict)
+space()
+
+xdict['School'] = my_data[2]
+print(xdict)
+space()
+
+xdict['My Location'] = 'Not Found'
+print(xdict)
+space()
+
+xdict['Nama'] = "Dika Mahendra"
+print(xdict)
+space()
+
+ask = input('What you wanna know? \n1. Name \n2. Age \n3. Country \n4. School \n5. location \n>>')
+ask = int(ask)
+
+if ask == 1:
+    print(xdict['Name'])
+elif ask == 2:
+    print(xdict['Umur'])
+elif ask == 3:
+    print(xdict['Country'])
+elif ask == 4:
+    print(xdict['Nama'])
+elif ask == 5:
+    print(xdict['My Location'])
+else:
+    print('Alright then, continue the code')
+
+
