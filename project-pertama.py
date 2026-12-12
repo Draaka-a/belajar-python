@@ -22,9 +22,17 @@ print("======================== DIKA HOTEL ========================")
 print("============================================================")
 print()
 print('Welcome to DIKA HOTEl \nMay I assist you today?')
-iHelp = int(input('1. Register \n2. Login \n3. Take a look our rooms'))
+inpuyHelp = int(input('1. Register \n2. Login \n3. Take a look our rooms'))
 
+def resgister(nama, akun, password):
+    print('Lets start make your account')
+    nama = ('May I get your name? \n')
+    akun = input('Please put your email address \n>> ')
+    password = input('Add your password \n')
+    people['user'].append(nama, akun, password)
+    return nama, akun, password
 
+def login
 
 
 
